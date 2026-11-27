@@ -1,43 +1,220 @@
 <!doctype html>
-<html lang="fr" dir="ltr"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NOVA | Gestion de magasin et d’atelier</title>
-<meta name="description" content="NOVA pour Windows : point de vente, stock, achats, atelier de réparation et rapports.">
-<link rel="canonical" href="https://lktechnologie.com/">
-<link rel="icon" href="/assets/nova-mark.svg" type="image/svg+xml">
-<meta property="og:title" content="NOVA | Gestion de magasin et d’atelier">
-<meta property="og:description" content="Point de vente, stock, achats et atelier de réparation dans un même logiciel.">
-<meta property="og:url" content="https://lktechnologie.com/">
-<style>
-:root{color-scheme:light;--ink:#201633;--muted:#594d6d;--purple:#5425a0;--line:#dfd4ee;--paper:#fcfaff;--white:#fff}
-*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Segoe UI",Tahoma,Arial,sans-serif} a{color:inherit} :focus-visible{outline:3px solid #782eca;outline-offset:4px} button{font:inherit} .wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
-header{border-bottom:1px solid var(--line);background:var(--white)} .bar,nav,.langs,.actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.bar{justify-content:space-between;padding-block:16px}.brand{display:inline-flex;gap:10px;align-items:center;font-size:1.35rem;font-weight:850;text-decoration:none;letter-spacing:.1em}.brand img{width:36px;height:36px}.langs{gap:3px;padding:3px;background:#f2ebfb;border-radius:12px}.langs button{min-width:42px;min-height:40px;border:0;border-radius:9px;background:transparent;color:var(--ink);cursor:pointer}.langs button[aria-pressed=true]{background:var(--purple);color:white} nav a{font-weight:650;text-decoration:none} nav a:hover{text-decoration:underline} .skip{position:absolute;inset-inline-start:10px;top:-100px;background:white;padding:10px;z-index:2}.skip:focus{top:10px}
-.hero{padding-block:clamp(58px,9vw,116px);background:radial-gradient(ellipse at top right,#e8d9ff 0%,#f7f0ff 44%,#fcfaff 78%)}.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,6vw,74px);align-items:center}.kicker{font-size:.82rem;font-weight:800;letter-spacing:.06em;color:var(--purple)} h1,h2,h3,p{margin:0} h1{font-size:clamp(2.35rem,5vw,4.7rem);line-height:1.12;letter-spacing:-.043em;margin-block:16px}.hero p{max-width:52ch;font-size:1.15rem;color:var(--muted)} [dir=rtl] h1,[dir=rtl] .kicker{letter-spacing:0}.actions{margin-block-start:24px;gap:10px}.btn{display:inline-block;padding:11px 16px;border-radius:11px;border:1px solid var(--line);background:var(--white);color:var(--purple);font-weight:750;text-decoration:none}.btn:hover{box-shadow:0 0 0 2px #b89ad8}.primary{background:var(--purple);border-color:var(--purple);color:#fff}
-.panel{border-radius:24px;padding:clamp(18px,4vw,34px);background:#25143e;color:#fff;box-shadow:0 20px 55px #33145a35}.panel .kicker{color:#dbc8ff}.panel h2{font-size:clamp(1.4rem,3vw,2rem);margin-block:9px 18px}.line{display:flex;align-items:center;gap:12px;border:1px solid #634f81;background:#382456;border-radius:12px;padding:11px 14px;margin-block-start:8px}.line b{display:grid;place-items:center;flex:0 0 32px;height:32px;border-radius:9px;background:#d9bcff;color:#291744;font-size:.82rem;direction:ltr}
-.features{padding-block:58px}.features h2,.contact h2{font-size:clamp(1.65rem,3vw,2.3rem);line-height:1.25}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-block-start:24px}.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px}.card h3{margin-block-end:5px}.card p,.contact p{color:var(--muted)}.contact{background:#eee3fd;border-radius:22px;padding:clamp(22px,6vw,45px);margin-block-end:52px}.contact p{margin-block-start:10px}.contact .actions{margin-block-start:18px}footer{border-top:1px solid var(--line);padding-block:22px;color:var(--muted)}
-@media(max-width:720px){.grid,.cards{grid-template-columns:1fr}.bar{gap:12px}nav{gap:12px}.hero{padding-block:46px}.features{padding-block:42px}}
-@media(max-width:360px){.wrap{width:calc(100% - 28px)}.btn{width:100%;text-align:center}}
-</style></head><body>
-<a class="skip" href="#main" data-skip>Aller au contenu</a>
-<header><div class="wrap bar"><a class="brand" href="/" aria-label="NOVA"><img src="/assets/nova-mark.svg" alt="" width="36" height="36"><bdi>NOVA</bdi></a><nav aria-label="Navigation"><a class="" href="#features" data-t="nav">Fonctionnalités</a><a class="" href="#contact" data-t="contact">Contact</a></nav><div class="langs" role="group" aria-label="Langue / اللغة / Language"><button type="button" lang="fr" data-lang="fr" aria-pressed="true">FR</button><button type="button" lang="ar" data-lang="ar" aria-pressed="false">عربي</button><button type="button" lang="en" data-lang="en" aria-pressed="false">EN</button></div></div></header>
-<main id="main"><section class="hero"><div class="wrap grid"><div><span class="kicker" data-t="eyebrow">GESTION DE MAGASIN ET D’ATELIER · WINDOWS</span><h1 data-t="title">Le magasin et l’atelier, dans NOVA.</h1><p data-t="intro">Vendez au comptoir, suivez vos stocks et gérez vos réparations depuis le même logiciel.</p><div class="actions"><a class="btn primary" href="https://wa.me/213672477480?text=Bonjour%2C%20je%20souhaite%20une%20pr%C3%A9sentation%20de%20NOVA." data-t="cta">Demander une présentation</a><a class="btn" href="#features" data-t="secondary">Voir les fonctionnalités</a></div></div>
-<div class="panel"><span class="kicker" data-t="panel">ESPACE DE TRAVAIL NOVA</span><h2 data-t="panelTitle">Du comptoir à l’atelier</h2><div class="line"><b aria-hidden="true">01</b><span data-t="r1">Ventes et retours</span></div><div class="line"><b aria-hidden="true">02</b><span data-t="r2">Stock et achats</span></div><div class="line"><b aria-hidden="true">03</b><span data-t="r3">Réception et livraison</span></div></div></div></section>
-<section class="wrap features" id="features"><h2 data-t="section">Tout ce qu’il faut au quotidien</h2><div class="cards"><article class="card"><h3 data-t="pos">Point de vente</h3><p data-t="posText">Gérez les ventes, les paiements et les retours depuis votre caisse.</p></article><article class="card"><h3 data-t="stock">Stock et achats</h3><p data-t="stockText">Suivez les quantités et les mouvements, gérez les commandes et les réceptions fournisseur.</p></article><article class="card"><h3 data-t="work">Atelier</h3><p data-t="workText">Suivez chaque réparation, de la réception à la livraison, avec son historique.</p></article><article class="card"><h3 data-t="reports">Rapports et caisse</h3><p data-t="reportsText">Consultez les ventes, les achats et les mouvements de caisse par période.</p></article></div></section>
-<section class="wrap contact" id="contact"><h2 data-t="ct">Vous voulez voir NOVA en action ?</h2><p data-t="cp">Contactez-nous pour une présentation ou pour connaître les modalités d’installation.</p><div class="actions"><a class="btn primary" href="https://wa.me/213672477480?text=Bonjour%2C%20je%20souhaite%20une%20pr%C3%A9sentation%20de%20NOVA." data-t="cta">Demander une présentation</a><a class="btn" href="mailto:LK.Technologie@yahoo.fr?subject=NOVA" data-t="email">Écrire un e-mail</a></div></section></main>
-<footer><div class="wrap"><span data-t="foot">NOVA · Logiciel de gestion</span></div></footer>
-<script>
-const copy={"fr":{"nav":"Fonctionnalités","contact":"Contact","eyebrow":"GESTION DE MAGASIN ET D’ATELIER · WINDOWS","title":"Le magasin et l’atelier, dans NOVA.","intro":"Vendez au comptoir, suivez vos stocks et gérez vos réparations depuis le même logiciel.","cta":"Demander une présentation","secondary":"Voir les fonctionnalités","panel":"ESPACE DE TRAVAIL NOVA","panelTitle":"Du comptoir à l’atelier","r1":"Ventes et retours","r2":"Stock et achats","r3":"Réception et livraison","section":"Tout ce qu’il faut au quotidien","pos":"Point de vente","posText":"Gérez les ventes, les paiements et les retours depuis votre caisse.","stock":"Stock et achats","stockText":"Suivez les quantités et les mouvements, gérez les commandes et les réceptions fournisseur.","work":"Atelier","workText":"Suivez chaque réparation, de la réception à la livraison, avec son historique.","reports":"Rapports et caisse","reportsText":"Consultez les ventes, les achats et les mouvements de caisse par période.","ct":"Vous voulez voir NOVA en action ?","cp":"Contactez-nous pour une présentation ou pour connaître les modalités d’installation.","email":"Écrire un e-mail","foot":"NOVA · Logiciel de gestion","wa":"Bonjour, je souhaite une présentation de NOVA."},"ar":{"nav":"المزايا","contact":"تواصل معنا","eyebrow":"تسيير المحلات وورشات الصيانة · ويندوز","title":"المحل والورشة، في NOVA.","intro":"سيّر المبيعات والمخزون وتابع ملفات الصيانة، كلّها من برنامج واحد.","cta":"اطلب عرضًا توضيحيًا","secondary":"اكتشف المزايا","panel":"مساحة عمل NOVA","panelTitle":"من نقطة البيع إلى الورشة","r1":"المبيعات والمرتجعات","r2":"المخزون والمشتريات","r3":"استلام الأجهزة وتسليمها","section":"أدواتك للعمل اليومي","pos":"نقطة البيع","posText":"سيّر المبيعات والتسديدات والمرتجعات من الصندوق.","stock":"المخزون والمشتريات","stockText":"تابع الكميات وحركات المخزون وطلبات الشراء والاستلام من الممونين.","work":"ورشة الصيانة","workText":"تابع كل ملف صيانة من استلام الجهاز إلى تسليمه، مع سجل العمليات.","reports":"التقارير والصندوق","reportsText":"راجع المبيعات والمشتريات وحركات الصندوق حسب الفترة.","ct":"حاب تشوف كيفاش يخدم NOVA؟","cp":"تواصل معنا لعرض توضيحي أو للاستفسار عن طريقة التثبيت.","email":"راسلنا بالبريد","foot":"NOVA · برنامج تسيير","wa":"السلام عليكم، حاب نشوف عرض لبرنامج NOVA."},"en":{"nav":"Features","contact":"Contact","eyebrow":"SHOP AND REPAIR MANAGEMENT · WINDOWS","title":"Your shop and workshop, in NOVA.","intro":"Run counter sales, track stock and manage repairs in one application.","cta":"Request a demo","secondary":"Explore features","panel":"NOVA WORKSPACE","panelTitle":"From checkout to repair","r1":"Sales and returns","r2":"Stock and purchasing","r3":"Intake and handover","section":"Tools for the day-to-day","pos":"Point of sale","posText":"Manage sales, payments and returns from your till.","stock":"Stock and purchasing","stockText":"Track quantities and stock movements, manage purchase orders and supplier deliveries.","work":"Repair workshop","workText":"Track repairs from intake to handover, with a history for each job.","reports":"Reports and cash","reportsText":"Review sales, purchases and cash movements by date range.","ct":"Want to see NOVA in action?","cp":"Contact us for a demo or for installation details.","email":"Send an email","foot":"NOVA · Management software","wa":"Hello, I’d like a demo of NOVA."}};
-const skip={fr:"Aller au contenu",ar:"انتقل إلى المحتوى",en:"Skip to content"};
-const titles={fr:"NOVA | Gestion de magasin et d’atelier",ar:"NOVA | تسيير المحلات وورشات الصيانة",en:"NOVA | Shop and repair management"};
-const nav={fr:"Navigation",ar:"التنقل",en:"Navigation"};
-const base="https://wa.me/213672477480";
-function applyLanguage(lang){
-  if(!Object.hasOwn(copy,lang))return;
-  const t=copy[lang]; document.documentElement.lang=lang; document.documentElement.dir=lang==="ar"?"rtl":"ltr";
-  document.title=titles[lang]; document.querySelector("[data-skip]").textContent=skip[lang]; document.querySelector("nav").setAttribute("aria-label",nav[lang]);
-  document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=t[el.dataset.t];if(el.dataset.t==="cta")el.href=base+"?text="+encodeURIComponent(t.wa)});
-  document.querySelectorAll("[data-lang]").forEach(el=>el.setAttribute("aria-pressed",String(el.dataset.lang===lang)));
-}
-document.querySelectorAll("[data-lang]").forEach(el=>el.addEventListener("click",()=>{applyLanguage(el.dataset.lang);try{localStorage.setItem("nova-site-lang",el.dataset.lang)}catch(_){}}));
-try{applyLanguage(new URLSearchParams(location.search).get("lang")||localStorage.getItem("nova-site-lang")||"fr")}catch(_){}
-</script></body></html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f7ff">
+  <title>NOVA | برنامج إدارة المتاجر وورشات الصيانة</title>
+  <meta name="description" content="تعرّف على NOVA لإدارة المبيعات والمخزون وورشات الصيانة، وتابع توفر نسختَي Windows وAndroid.">
+  <meta property="og:title" content="NOVA | برنامج إدارة المتاجر وورشات الصيانة">
+  <meta property="og:description" content="المبيعات والمخزون وورشة الصيانة في مكان واحد.">
+  <meta property="og:url" content="https://lktechnologie.com/">
+  <link rel="canonical" href="https://lktechnologie.com/">
+  <link rel="icon" href="/assets/nova-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/nova/tajawal-arabic-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/nova/site.css">
+  <script src="/assets/nova/copy.js" defer></script>
+  <script src="/assets/nova/site.js" defer></script>
+</head>
+<body id="top">
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.1 16.4a9 9 0 0 0-12.5-12.5A9 9 0 0 0 4 15.9L3 21l5-1.3a9 9 0 0 0 12.1-3.3Z"/><path d="M8.4 8.2c.6 3.6 3.3 6.4 6.8 7.2m-6.8-7.2 1.3-.5 1.3 2.5-1 1.1m5.2 4.1.7-1.4-2.5-1.3-1.2 1"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.2l2.5 10h10.6L21 7H6m2 7-1 3h12"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm9 5v8l-9 5-9-5V8m9 5v8M7.5 5.5l9 5"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="M21 7a5 5 0 0 1-6.8 5.6l-7.7 7.7a2 2 0 0 1-2.8-2.8l7.7-7.7A5 5 0 0 1 17 3l-3 3 1 3 3 1 3-3Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2m2-14a3 3 0 0 1 0 6m4 8v-2a4 4 0 0 0-3-3.9"/></symbol>
+    <symbol id="i-bars" viewBox="0 0 24 24"><path d="M4 4v16h16M9 15v-3m5 3V7m5 8v-5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v3m-4 0h8"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+
+  <a href="#main" class="skip" data-i18n="skipLink">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a href="#top" class="brand" aria-label="NOVA"><img src="/assets/nova-mark.svg" width="37" height="37" alt=""><bdi>NOVA</bdi></a>
+      <nav class="main-nav" aria-label="التنقل الرئيسي" data-i18n-label="mainNavLabel">
+        <a href="#features" data-i18n="navFeatures">الخصائص</a>
+        <a href="#screens" data-i18n="navScreens">صور NOVA</a>
+        <a href="#downloads" data-i18n="navDownloads">التنزيلات</a>
+      </nav>
+      <div class="header-actions">
+        <div class="languages" id="language" role="group" aria-label="لغة الموقع" data-i18n-label="languageLabel" dir="ltr">
+          <button type="button" lang="ar" data-lang="ar" aria-pressed="true">عربي</button>
+          <button type="button" lang="fr" data-lang="fr" aria-pressed="false">FR</button>
+          <button type="button" lang="en" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#contact" class="header-contact"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg><span data-i18n="navContact">تواصل معنا</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow"><span aria-hidden="true"></span><span data-i18n="heroEyebrow">من المتجر إلى الورشة</span></p>
+          <h1><span data-i18n="heroTitle">أدر متجرك وورشتك</span><strong data-i18n="heroAccent">من مكان واحد.</strong></h1>
+          <p class="hero-description" data-i18n="heroDescription">تابع المبيعات والمخزون وأعمال الصيانة، من أول عملية بيع إلى تسليم الجهاز للعميل.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#downloads"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="heroDownload">تنزيلات NOVA</span></a>
+            <a class="button button-white" href="#screens" data-i18n="heroScreens">شاهد واجهة NOVA</a>
+          </div>
+          <ul class="platforms">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><bdi>Windows</bdi></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><bdi>Android</bdi></li>
+          </ul>
+        </div>
+        <figure class="hero-visual">
+          <div class="visual-stage">
+            <div class="preview-window" dir="ltr">
+              <img src="/assets/nova/screens/dashboard.webp" width="1920" height="1050" alt="لوحة تحكم NOVA على Windows" data-i18n-alt="heroDashboardAlt" fetchpriority="high">
+            </div>
+            <div class="preview-phone" dir="ltr">
+              <img src="/assets/nova/screens/mobile-home.webp" width="684" height="1432" alt="الشاشة الرئيسية لتطبيق NOVA على Android" data-i18n-alt="heroMobileAlt">
+            </div>
+          </div>
+          <figcaption data-i18n="heroCaption">واجهة NOVA على Windows وAndroid</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="kicker" data-i18n="featuresKicker">خصائص البرنامج</p>
+          <h2 data-i18n="featuresTitle">أدوات عملك اليومي، في مكان واحد</h2>
+          <p data-i18n="featuresIntro">من أول عملية بيع إلى آخر جهاز في الورشة، تابع كل ما يجري في نشاطك.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature"><div class="tile-icon violet"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg></div><h3 data-i18n="featurePos">نقطة البيع</h3><p data-i18n="featurePosText">سجّل المبيعات والمدفوعات والمرتجعات مباشرة من الصندوق.</p></article>
+          <article class="feature"><div class="tile-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></div><h3 data-i18n="featureStock">المخزون والمشتريات</h3><p data-i18n="featureStockText">تابع الكميات وحركات المخزون، وأدر طلبات الشراء واستلام البضائع.</p></article>
+          <article class="feature"><div class="tile-icon peach"><svg class="icon" aria-hidden="true"><use href="#i-tool"/></svg></div><h3 data-i18n="featureWorkshop">ورشة الصيانة</h3><p data-i18n="featureWorkshopText">تابع الجهاز من الاستلام والتشخيص إلى الإصلاح والتسليم.</p></article>
+          <article class="feature"><div class="tile-icon mint"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div><h3 data-i18n="featureContacts">العملاء والموردون</h3><p data-i18n="featureContactsText">راجع بيانات العملاء والموردين وسجل تعاملاتهم.</p></article>
+          <article class="feature"><div class="tile-icon violet"><svg class="icon" aria-hidden="true"><use href="#i-bars"/></svg></div><h3 data-i18n="featureCash">الصندوق والتقارير</h3><p data-i18n="featureCashText">راجع المبيعات والمشتريات وحركات الصندوق خلال الفترة التي تختارها.</p></article>
+          <article class="feature"><div class="tile-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></div><h3 data-i18n="featureDashboard">لوحة التحكم</h3><p data-i18n="featureDashboardText">اطّلع من شاشة واحدة على المؤشرات التي تحتاجها لمتابعة نشاطك.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens" class="section section-tinted">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 data-i18n="screensTitle">جولة داخل NOVA</h2>
+          <p data-i18n="screensIntro">لقطات من برنامج NOVA وتطبيقه. اختر صورة لتكبيرها.</p>
+        </div>
+        <div class="screens-group">
+          <h3 data-i18n="screensWindows">NOVA على Windows</h3>
+          <div class="screens-grid">
+            <button type="button" class="screen-card" data-gallery-image="/assets/nova/screens/dashboard.webp">
+              <span class="screen-image"><img src="/assets/nova/screens/dashboard.webp" width="1920" height="1050" alt="" loading="lazy" decoding="async"></span>
+              <span class="screen-label"><span data-i18n="screen-dashboard">لوحة التحكم</span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
+            </button>
+            <button type="button" class="screen-card" data-gallery-image="/assets/nova/screens/pos.webp">
+              <span class="screen-image"><img src="/assets/nova/screens/pos.webp" width="1920" height="1050" alt="" loading="lazy" decoding="async"></span>
+              <span class="screen-label"><span data-i18n="screen-pos">نقطة البيع</span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
+            </button>
+            <button type="button" class="screen-card" data-gallery-image="/assets/nova/screens/intake.webp">
+              <span class="screen-image"><img src="/assets/nova/screens/intake.webp" width="1920" height="1050" alt="" loading="lazy" decoding="async"></span>
+              <span class="screen-label"><span data-i18n="screen-intake">استلام جهاز للصيانة</span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
+            </button>
+            <button type="button" class="screen-card" data-gallery-image="/assets/nova/screens/reports.webp">
+              <span class="screen-image"><img src="/assets/nova/screens/reports.webp" width="1920" height="1050" alt="" loading="lazy" decoding="async"></span>
+              <span class="screen-label"><span data-i18n="screen-reports">التقارير المالية</span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
+            </button>
+            <button type="button" class="screen-card" data-gallery-image="/assets/nova/screens/alerts.webp">
+              <span class="screen-image"><img src="/assets/nova/screens/alerts.webp" width="1920" height="1050" alt="" loading="lazy" decoding="async"></span>
+              <span class="screen-label"><span data-i18n="screen-alerts">تنبيهات المخزون</span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
+            </button>
+            <button type="button" class="screen-card" data-gallery-image="/assets/nova/screens/settings.webp">
+              <span class="screen-image"><img src="/assets/nova/screens/settings.webp" width="1920" height="1050" alt="" loading="lazy" decoding="async"></span>
+              <span class="screen-label"><span data-i18n="screen-settings">إعدادات اللغة</span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
+            </button>
+          </div>
+        </div>
+        <div class="screens-group">
+          <h3 data-i18n="screensAndroid">NOVA على Android</h3>
+          <div class="screens-grid screens-grid-phones">
+            <button type="button" class="screen-card" data-gallery-image="/assets/nova/screens/mobile-home.webp">
+              <span class="screen-image"><img src="/assets/nova/screens/mobile-home.webp" width="684" height="1432" alt="" loading="lazy" decoding="async"></span>
+              <span class="screen-label"><span data-i18n="screen-mobile-home">الشاشة الرئيسية</span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
+            </button>
+            <button type="button" class="screen-card" data-gallery-image="/assets/nova/screens/mobile-pos.webp">
+              <span class="screen-image"><img src="/assets/nova/screens/mobile-pos.webp" width="684" height="1432" alt="" loading="lazy" decoding="async"></span>
+              <span class="screen-label"><span data-i18n="screen-mobile-pos">الصندوق والمبيعات</span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
+            </button>
+            <button type="button" class="screen-card" data-gallery-image="/assets/nova/screens/mobile-stock.webp">
+              <span class="screen-image"><img src="/assets/nova/screens/mobile-stock.webp" width="684" height="1432" alt="" loading="lazy" decoding="async"></span>
+              <span class="screen-label"><span data-i18n="screen-mobile-stock">المنتجات والمخزون</span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
+            </button>
+            <button type="button" class="screen-card" data-gallery-image="/assets/nova/screens/mobile-tools.webp">
+              <span class="screen-image"><img src="/assets/nova/screens/mobile-tools.webp" width="684" height="1432" alt="" loading="lazy" decoding="async"></span>
+              <span class="screen-label"><span data-i18n="screen-mobile-tools">أدوات إدارة النشاط</span><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></span>
+            </button>
+          </div>
+        </div>
+        <dialog id="gallery-dialog" aria-labelledby="gallery-title">
+          <div class="gallery-bar"><span id="gallery-title" data-i18n="galleryTitle">لقطة من NOVA</span><button type="button" data-close-gallery data-i18n="closeGallery">إغلاق</button></div>
+          <img alt="">
+        </dialog>
+      </div>
+    </section>
+
+    <section id="downloads" class="section">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="kicker" data-i18n="downloadsKicker">التنزيلات</p>
+          <h2 data-i18n="downloadsTitle">تنزيل NOVA لنظامَي Windows وAndroid</h2>
+          <p data-i18n="downloadsIntro">ستظهر روابط التثبيت هنا عند إتاحة ملفات NOVA.</p>
+        </div>
+        <div class="downloads-grid">
+          <article class="download-card">
+            <div class="tile-icon violet"><svg class="icon" aria-hidden="true"><use href="#i-monitor"/></svg></div>
+            <div class="download-copy">
+              <div class="download-title"><h3 data-i18n="windowsTitle">برنامج الحاسوب</h3><bdi class="version">EXE</bdi></div>
+              <p data-i18n="windowsInfo">رابط تنزيل نسخة Windows غير متاح حاليًا.</p>
+            </div>
+          </article>
+          <article class="download-card">
+            <div class="tile-icon mint"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></div>
+            <div class="download-copy">
+              <div class="download-title"><h3 data-i18n="mobileTitle">تطبيق الهاتف</h3><bdi class="version">APK</bdi></div>
+              <p data-i18n="mobileInfo">رابط تنزيل نسخة Android غير متاح حاليًا.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="shell">
+        <div class="contact-panel">
+          <div>
+            <p class="kicker" data-i18n="contactKicker">تواصل عبر واتساب</p>
+            <h2 data-i18n="contactTitle">هل تريد الشراء أو لديك سؤال؟</h2>
+            <p data-i18n="contactIntro">راسلنا لمعرفة السعر وطلب الترخيص، أو للاستفسار عن النسخة المناسبة لنشاطك.</p>
+          </div>
+          <div class="actions">
+            <a class="button button-whatsapp" href="https://wa.me/213672477480?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%B7%D8%B1%D9%8A%D9%82%D8%A9%20%D8%B4%D8%B1%D8%A7%D8%A1%20%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5%20NOVA." data-whatsapp="purchase"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg><span data-i18n="contactBuy">اطلب الشراء</span></a>
+            <a class="button button-dark-outline" href="https://wa.me/213672477480?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20NOVA%20%D9%88%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A7%D9%84%D9%87%D8%A7%D8%AA%D9%81." data-whatsapp="inquiry"><span data-i18n="contactAsk">أرسل استفسارًا</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="#top" class="brand" aria-label="NOVA"><img src="/assets/nova-mark.svg" width="33" height="33" alt=""><bdi>NOVA</bdi></a>
+      <p data-i18n="footerDescription">برنامج إدارة المتاجر وورشات الصيانة.</p>
+      <a class="footer-email" href="mailto:LK.Technologie@yahoo.fr?subject=NOVA"><bdi>LK.Technologie@yahoo.fr</bdi></a>
+      <a href="#top" class="top-link"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg><span data-i18n="topLink">العودة إلى الأعلى</span></a>
+    </div>
+  </footer>
+</body>
+</html>
